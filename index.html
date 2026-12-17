@@ -9,10 +9,10 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=5">
+    <link rel="stylesheet" href="styles.css?v=6">
     <style>
         @media screen { .print-only { display:none } }
-        @media print { .screen-only, #education .description { display:none } }
+
     </style>
 </head>
 <body>
@@ -29,7 +29,7 @@
         </button>
     </div>
     <div class="container" style="position:relative;">
-        <header>
+        <header class="screen-only">
             <div class="profile-img">
                 <img src="me2.jpg" alt="Alain Yang">
             </div>
@@ -45,6 +45,13 @@
             </div>
         </header>
 
+        <header class="print-only">
+<img src="me2.jpg" width="424" height="474" alt="Alain Yang">
+<div class="identity"><div class="where"><span data-en="Italy · Remote across Europe" data-it="Italia · Da remoto in Europa" data-fr="Italie · À distance en Europe">Italie · À distance en Europe</span></div>
+<h1>Alain Yang</h1><div id="role"><span data-en="Senior Full Stack Engineer" data-it="Sviluppatore Full Stack Senior" data-fr="Ingénieur Full Stack Senior">Ingénieur Full Stack Senior</span></div>
+<p><span data-en="I build SaaS products with Angular and TypeScript. At Les Minouilles, I coordinate AI agents to develop, test and ship these applications." data-it="Sviluppo prodotti SaaS con Angular e TypeScript. Con Les Minouilles coordino agenti IA per sviluppare, testare e rilasciare queste applicazioni." data-fr="Je conçois des produits SaaS en Angular et TypeScript. Chez Les Minouilles, j’orchestre des agents IA pour développer, tester et livrer ces applications.">Je conçois des produits SaaS en Angular et TypeScript. Chez Les Minouilles, j’orchestre des agents IA pour développer, tester et livrer ces applications.</span></p></div>
+<div class="contact-info"></div>
+</header>
         <main>
             <section id="about">
                 <h2 data-en="About Me" data-fr="À propos" data-it="Chi sono">About Me</h2>
@@ -290,6 +297,18 @@
                 </div>
             </section>
 
+        <aside class="print-only"><section><h2><span data-en="Skills" data-it="Competenze" data-fr="Compétences">Compétences</span></h2>
+<h4>Front-end</h4><div class="tags"><span>Angular</span> <span>TypeScript</span> <span>RxJS</span> <span>Signals</span> <span>NgRx SignalStore</span> <span>PrimeNG</span> <span>Tailwind CSS</span> <span>Ionic</span></div>
+<h4>Back-end</h4><div class="tags"><span>Node.js</span> <span>NestJS</span> <span>GraphQL</span> <span>Hasura</span> <span>REST</span> <span>PostgreSQL</span> <span>Supabase</span> <span>Keycloak</span> <span>Java</span> <span>Spring</span></div>
+<h4><span data-en="AI & quality" data-it="IA e qualità" data-fr="IA et qualité">IA et qualité</span></h4><div class="tags"><span>Claude Code</span> <span>MCP</span> <span>GitHub Copilot</span> <span>Vitest</span> <span>CI/CD</span></div>
+<h4>DevOps</h4><div class="tags"><span>Nx</span> <span>Git</span> <span>Docker</span> <span>AWS</span> <span>S3</span> <span>Coolify</span> <span>Linux</span></div>
+</section>
+<section><h2><span data-en="Projects" data-it="Progetti" data-fr="Projets">Projets</span></h2>
+<h4>ZenPlanning</h4><p><span data-en="Online booking, scheduling and client records for beauty professionals." data-it="Prenotazioni, agenda e gestione clienti per i professionisti del settore estetico." data-fr="Réservation en ligne, agenda et suivi client pour les professionnels de la beauté.">Réservation en ligne, agenda et suivi client pour les professionnels de la beauté.</span></p>
+<h4>GamingPals</h4><p><span data-en="Real-time gaming stats using the Riot API, asynchronous data collection and PostgreSQL caching." data-it="Statistiche di gioco in tempo reale con API Riot, raccolta asincrona e cache PostgreSQL." data-fr="Statistiques de jeu en temps réel avec l’API Riot, collecte asynchrone et cache PostgreSQL.">Statistiques de jeu en temps réel avec l’API Riot, collecte asynchrone et cache PostgreSQL.</span></p></section>
+<section><h2><span data-en="Education" data-it="Formazione" data-fr="Formation">Formation</span></h2><h4>Humanbooster · 2019</h4><p><span data-en="Java / J2EE Certificate" data-it="Certificazione Java / J2EE" data-fr="Certificat Java / J2EE">Certificat Java / J2EE</span></p><h4>EPITECH · 2007 – 2010</h4><p><span data-en="Computer engineering" data-it="Ingegneria informatica" data-fr="Ingénierie informatique">Ingénierie informatique</span></p></section>
+<section><h2><span data-en="Languages" data-it="Lingue" data-fr="Langues">Langues</span></h2><p><span data-en="French · Native" data-it="Francese · Madrelingua" data-fr="Français · Langue maternelle">Français · Langue maternelle</span><br><span data-en="English" data-it="Inglese" data-fr="Anglais">Anglais</span> · B2 (TOEIC 700)<br><span data-en="Italian · Learning" data-it="Italiano · In apprendimento" data-fr="Italien · En apprentissage">Italien · En apprentissage</span><br><span data-en="Chinese" data-it="Cinese" data-fr="Chinois">Chinois</span></p></section>
+</aside>
         </main>
 
         <footer>
@@ -327,6 +346,14 @@
             document.documentElement.lang = lang;
             document.title = 'Alain Yang — ' + document.querySelector('.title').textContent;
         }
+
+        // Use the same destinations on paper and in the PDF as on screen.
+        const contacts = document.querySelector('header.print-only .contact-info');
+        document.querySelectorAll('header.screen-only .contact-info a').forEach(link => {
+            const copy = link.cloneNode(true);
+            if (link.protocol === 'https:') copy.textContent = link.href;
+            contacts.append(copy);
+        });
 
         // Load saved theme (default: light)
         if (localStorage.getItem('theme') !== 'dark') {
