@@ -1,145 +1,343 @@
-<!doctype html>
-<html lang="fr">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alain Yang — Ingénieur Full Stack Senior</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alain Yang — Ingénieur Full Stack Senior</title>
 <meta name="description" content="Alain Yang · Angular, TypeScript, Node.js, SaaS et orchestration d’agents IA. Fondateur du studio Les Minouilles, basé en Italie.">
-<link rel="icon" href="/favicon.ico">
-<link rel="stylesheet" href="styles.css?v=20261217">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=4">
+    <style>
+        @media screen { .print-only { display:none } }
+        @media print { .screen-only, #education .description { display:none } }
+    </style>
 </head>
 <body>
-<div class="wrap">
-<nav aria-label="CV"><div class="brand"><b>AY</b><span>Alain Yang</span></div>
-<div class="langs"><button lang="fr" data-lang="fr" aria-pressed="true">FR</button><button lang="en" data-lang="en" aria-pressed="false">EN</button><button lang="it" data-lang="it" aria-pressed="false">IT</button></div>
-<button id="theme" aria-label="Thème"><svg viewBox="0 0 24 24"><path d="M21 13A9 9 0 0111 3a9 9 0 1010 10Z"/></svg></button>
-<button id="print"><svg viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H3V9h18v9h-3M6 14h12v7H6zM17 11.5h1"/></svg><span data-en="Print" data-it="Stampa">Imprimer</span> / PDF</button></nav>
-<header>
-<img src="me2.jpg" width="424" height="474" alt="Alain Yang">
-<div class="identity"><div class="where"><span data-en="Italy · Remote across Europe" data-it="Italia · Da remoto in Europa">Italie · À distance en Europe</span></div>
-<h1>Alain Yang</h1><div id="role"><span data-en="Senior Full Stack Engineer" data-it="Sviluppatore Full Stack Senior">Ingénieur Full Stack Senior</span></div>
-<p><span data-en="I build SaaS products with Angular and TypeScript. At Les Minouilles, I coordinate AI agents to develop, test and ship these applications." data-it="Sviluppo prodotti SaaS con Angular e TypeScript. Con Les Minouilles coordino agenti IA per sviluppare, testare e rilasciare queste applicazioni.">Je conçois des produits SaaS en Angular et TypeScript. Chez Les Minouilles, j’orchestre des agents IA pour développer, tester et livrer ces applications.</span></p></div>
-<div class="contact"><a href="mailto:yangalain.fr@gmail.com">yangalain.fr@gmail.com</a><a href="https://github.com/yangalainfr">GitHub<span class="paper"> / yangalainfr</span></a><a href="https://www.linkedin.com/in/alain-yang-10863088/">LinkedIn<span class="paper"> / Alain Yang</span></a><a href="https://les-minouilles.fr/fr/home">les-minouilles.fr</a></div>
-</header>
-<main><section><h2><span data-en="Experience" data-it="Esperienza">Expérience</span></h2><article>
-  <div class="job"><h3>Les Minouilles</h3><div class="date">08.2026 – <span data-en="Present" data-it="Oggi">Aujourd’hui</span></div></div>
-  <div class="role"><span data-en="Founder & Full Stack Engineer" data-it="Fondatore e sviluppatore Full Stack">Fondateur & Ingénieur Full Stack</span></div>
-  <div class="screen"><p><span data-en="Independent web development studio building custom business applications, SaaS products and AI-assisted development tools." data-it="Studio indipendente specializzato in applicazioni gestionali, prodotti SaaS e automazione dello sviluppo software con agenti IA.">Studio indépendant de développement web spécialisé dans les applications métier, les produits SaaS et l’automatisation du développement par l’IA.</span></p>
-  <ul><li><span data-en="Orchestrate AI agents with Claude Code and MCP on self-hosted infrastructure, from specification to deployment." data-it="Orchestro agenti IA con Claude Code e MCP su un’infrastruttura che gestisco direttamente, dalle specifiche al rilascio in produzione.">Orchestrer des agents IA avec Claude Code et MCP sur une infrastructure auto-hébergée, de la spécification au déploiement.</span></li>
-<li><span data-en="Define acceptance criteria, break features into tasks and track each agent’s progress." data-it="Definisco i criteri di accettazione, suddivido le funzionalità in attività e seguo l’avanzamento degli agenti.">Définir les critères d’acceptation, découper les fonctionnalités en tâches et suivre l’avancement des agents.</span></li>
-<li><span data-en="Automate testing and code reviews, adjusting review depth to the risk of each change." data-it="Automatizzo i test e la revisione del codice, adattando i controlli al rischio di ogni modifica.">Automatiser les tests et les revues de code, puis adapter la profondeur des contrôles au risque de chaque modification.</span></li>
-<li><span data-en="Monitor CI/CD checks and optimize token usage across agents." data-it="Monitoro le pipeline CI/CD e ottimizzo il consumo di token degli agenti.">Suivre les résultats de la CI/CD et optimiser la consommation de tokens des agents.</span></li>
-<li><span data-en="Build ZenPlanning, a booking and client management platform for independent beauty professionals." data-it="Sviluppo ZenPlanning, una piattaforma per la gestione delle prenotazioni e dei clienti dei centri estetici.">Concevoir ZenPlanning, un SaaS de réservation et de suivi client pour les professionnels de la beauté.</span></li>
-<li><span data-en="Develop Angular interfaces and build GraphQL APIs with NestJS in a TypeScript Nx monorepo." data-it="Realizzo interfacce Angular e API GraphQL con NestJS in un monorepo Nx in TypeScript.">Développer les interfaces Angular et les API NestJS et GraphQL en TypeScript dans un monorepo Nx.</span></li>
-<li><span data-en="Manage PostgreSQL databases and deploy, host and maintain applications with Docker." data-it="Gestisco i database PostgreSQL, il rilascio con Docker, l’hosting e la manutenzione delle applicazioni.">Administrer les bases PostgreSQL et assurer le déploiement, l’hébergement et la maintenance des applications avec Docker.</span></li></ul></div>
-  <p class="paper"><span data-en="Founded an independent studio and built ZenPlanning, a booking and client management SaaS. Orchestrate AI agents with Claude Code and MCP to plan tasks, write and test code, automate reviews and monitor CI/CD." data-it="Studio indipendente. Sviluppo di ZenPlanning, piattaforma SaaS per prenotazioni e gestione clienti. Orchestrazione di agenti IA con Claude Code e MCP per pianificazione, sviluppo, test, revisione del codice e controllo delle pipeline CI/CD.">Studio indépendant. Développement de ZenPlanning, SaaS de réservation et de suivi client. Orchestration d’agents IA avec Claude Code et MCP pour planifier les tâches, écrire et tester le code, automatiser les revues et suivre la CI/CD.</span></p>
-</article>
-<article>
-  <div class="job"><h3>CinéDéco</h3><div class="date">06.2026 – <span data-en="Present" data-it="Oggi">Aujourd’hui</span></div></div>
-  <div class="role"><span data-en="Full Stack Engineer" data-it="Sviluppatore Full Stack">Ingénieur Full Stack</span> · Freelance</div>
-  <div class="screen"><p><span data-en="Film and TV production platform for location scouting, set decoration, scheduling, crew coordination, inventory and supplier management." data-it="Piattaforma per la preparazione di produzioni cinematografiche e televisive, dalla ricerca delle location alla gestione di scenografie, calendari, troupe, inventario e fornitori.">Plateforme de préparation des tournages cinéma et télévision qui réunit repérages, décoration, planning, équipes, inventaire et fournisseurs.</span></p>
-  <ul><li><span data-en="Build script import tools and interactive maps for location scouting." data-it="Sviluppo strumenti per importare le sceneggiature e pianificare i sopralluoghi su mappe interattive.">Développer l’import de scénarios et les cartes interactives pour préparer les repérages.</span></li>
-<li><span data-en="Design role-based approval workflows for production teams." data-it="Configuro i flussi di approvazione in base ai ruoli della troupe.">Concevoir les parcours de validation selon les rôles des équipes de production.</span></li>
-<li><span data-en="Generate PDF documents to share production information." data-it="Realizzo esportazioni in PDF per condividere i documenti di produzione.">Générer les documents PDF nécessaires au partage des informations de tournage.</span></li>
-<li><span data-en="Develop Angular interfaces and NestJS services in an Nx monorepo." data-it="Sviluppo interfacce Angular e servizi NestJS in un monorepo Nx.">Développer les interfaces Angular et les services NestJS dans un monorepo Nx.</span></li>
-<li><span data-en="Model production data in PostgreSQL and integrate single sign-on (SSO) with Keycloak." data-it="Modello i dati in PostgreSQL e integro l’autenticazione unica (SSO) con Keycloak.">Modéliser les données dans PostgreSQL et intégrer l’authentification unique (SSO) avec Keycloak.</span></li></ul></div>
-  <p class="paper"><span data-en="Film and TV production platform for scouting, set decoration and scheduling. Built script imports, interactive maps, PDF exports and role-based approvals with Angular, NestJS, Nx, PostgreSQL and Keycloak SSO." data-it="Piattaforma per cinema e TV dedicata a sopralluoghi, scenografie e pianificazione. Importazione di sceneggiature, mappe, PDF e approvazioni per ruolo con Angular, NestJS, Nx, PostgreSQL e Keycloak SSO.">Plateforme cinéma et TV pour les repérages, les décors et le planning. Import de scénarios, cartes interactives, exports PDF et validations par rôle. Angular, NestJS, Nx, PostgreSQL et SSO Keycloak.</span></p>
-</article>
-<article>
-  <div class="job"><h3>Molecule Science</h3><div class="date">03.2022 – 06.2026</div></div>
-  <div class="role"><span data-en="Full Stack Engineer" data-it="Sviluppatore Full Stack">Ingénieur Full Stack</span></div>
-  <div class="screen"><p><span data-en="AdTech SaaS platform bringing media plans, ad campaigns and data from multiple demand-side platforms (DSPs) into one place." data-it="Piattaforma SaaS AdTech che riunisce piani media, campagne pubblicitarie e dati provenienti da diverse piattaforme di acquisto programmatico (DSP).">Plateforme SaaS AdTech centralisant les plans médias, les campagnes publicitaires et les données de plusieurs plateformes d’achat programmatique (DSP).</span></p>
-  <ul><li><span data-en="Defined campaign planning and tracking requirements with product owners." data-it="Ho definito con i Product Owner i requisiti per la pianificazione e il monitoraggio delle campagne.">Cadrer les besoins de planification et de suivi des campagnes avec les Product Owners.</span></li>
-<li><span data-en="Built Angular interfaces and Node.js services in TypeScript." data-it="Ho progettato interfacce Angular e servizi Node.js in TypeScript.">Concevoir les interfaces Angular et les services Node.js en TypeScript.</span></li>
-<li><span data-en="Applied functional programming techniques to transform advertising data." data-it="Ho applicato i principi della programmazione funzionale all’elaborazione dei dati pubblicitari.">Appliquer les principes de programmation fonctionnelle au traitement des données publicitaires.</span></li>
-<li><span data-en="Designed PostgreSQL data models and exposed GraphQL APIs through Hasura." data-it="Ho modellato i dati in PostgreSQL ed esposto API GraphQL tramite Hasura.">Modéliser les données dans PostgreSQL et exposer les API GraphQL avec Hasura.</span></li>
-<li><span data-en="Optimized data pipelines and application performance." data-it="Ho ottimizzato i flussi di elaborazione dei dati e le prestazioni dell’applicazione.">Optimiser les flux de traitement des données et les performances de l’application.</span></li>
-<li><span data-en="Deployed and maintained services on AWS." data-it="Ho gestito il rilascio e la manutenzione dei servizi su AWS.">Déployer et maintenir les services sur AWS.</span></li></ul></div>
-  <p class="paper"><span data-en="AdTech SaaS platform for media plans, campaigns and DSP data. Built Angular interfaces and Node.js services using functional TypeScript. Modeled PostgreSQL data, exposed GraphQL APIs with Hasura and deployed services on AWS." data-it="SaaS AdTech per piani media, campagne e dati delle DSP. Interfacce Angular, servizi Node.js e programmazione funzionale in TypeScript. Modellazione dei dati in PostgreSQL, API GraphQL con Hasura e rilascio su AWS.">SaaS AdTech centralisant plans médias, campagnes et données de DSP. Interfaces Angular, services Node.js et traitement fonctionnel des données en TypeScript. Modélisation PostgreSQL, API GraphQL avec Hasura et déploiement sur AWS.</span></p>
-</article>
-<article>
-  <div class="job"><h3>eMoteev</h3><div class="date">07.2020 – 05.2022</div></div>
-  <div class="role"><span data-en="Front-End Developer" data-it="Sviluppatore Front-End">Développeur Front-End</span></div>
-  <div class="screen"><p><span data-en="Moved from creative design into front-end development to build interactive ads for programmatic campaigns." data-it="Dopo l’esperienza nel design pubblicitario, sono passato allo sviluppo front-end di formati interattivi per campagne programmatiche.">Développement de formats publicitaires interactifs pour des campagnes programmatiques, après une première expérience en création graphique chez eMoteev.</span></p>
-  <ul><li><span data-en="Worked with designers and account teams to translate advertiser briefs into interactive experiences." data-it="Ho tradotto i brief dei clienti in interazioni con il supporto dei team creativo e commerciale.">Traduire les briefs des annonceurs en interactions avec les équipes créatives et commerciales.</span></li>
-<li><span data-en="Built reusable components in HTML, CSS and JavaScript." data-it="Ho sviluppato componenti riutilizzabili in HTML, CSS e JavaScript.">Développer des composants réutilisables en HTML, CSS et JavaScript.</span></li>
-<li><span data-en="Integrated video, carousels and expandable banners into rich media ads." data-it="Ho integrato video, caroselli e banner espandibili negli annunci rich media.">Intégrer vidéos, carrousels et bannières dépliables dans les créations rich media.</span></li>
-<li><span data-en="Optimized load times and tested rendering across browsers." data-it="Ho ottimizzato i tempi di caricamento e verificato la compatibilità tra browser.">Optimiser les temps de chargement et tester le rendu sur différents navigateurs.</span></li></ul></div>
-  <p class="paper"><span data-en="Developed interactive ad components in JavaScript, HTML and CSS. Optimized load times and tested browser compatibility." data-it="Componenti rich media in JavaScript, HTML e CSS per campagne programmatiche. Ottimizzazione dei tempi di caricamento e test di compatibilità tra browser.">Composants rich media en JavaScript, HTML et CSS pour des campagnes programmatiques. Optimisation du chargement et tests de compatibilité entre navigateurs.</span></p>
-</article>
-<article>
-  <div class="job"><h3>eMoteev</h3><div class="date">07.2019 – 07.2020</div></div>
-  <div class="role"><span data-en="Creative Designer" data-it="Designer pubblicitario">Designer créatif</span></div>
-  <div class="screen"><p><span data-en="Designed interactive ads for display campaigns." data-it="Ideazione e realizzazione di annunci interattivi per campagne display.">Création de publicités interactives pour des campagnes display.</span></p>
-  <ul><li><span data-en="Created visuals and prototyped interactions in HTML5, CSS3 and JavaScript." data-it="Ho progettato la grafica e prototipato le interazioni in HTML5, CSS3 e JavaScript.">Concevoir les visuels et prototyper les interactions en HTML5, CSS3 et JavaScript.</span></li>
-<li><span data-en="Adapted layouts and animations to different devices and ad formats." data-it="Ho adattato animazioni e layout ai diversi formati e dispositivi.">Adapter les animations et les mises en page aux différents formats et supports.</span></li>
-<li><span data-en="Checked file size, dimensions and compatibility against ad network requirements." data-it="Ho verificato il peso, le dimensioni e la compatibilità dei file prima della pubblicazione.">Vérifier le poids, les dimensions et la compatibilité des fichiers avant diffusion.</span></li></ul></div>
-  <p class="paper"><span data-en="Designed and prototyped interactive display ads in HTML5, CSS3 and JavaScript." data-it="Progettazione e prototipazione di annunci interattivi in HTML5, CSS3 e JavaScript.">Conception et prototypage d’annonces interactives en HTML5, CSS3 et JavaScript.</span></p>
-</article>
-<article>
-  <div class="job"><h3>Cité scolaire Chaptal</h3><div class="date">09.2011 – 09.2012</div></div>
-  <div class="role"><span data-en="IT Support Assistant" data-it="Assistente informatico (TICE / AED)">Assistant informatique (TICE / AED)</span></div>
-  <div class="screen"><p><span data-en="Provided IT support to teachers and students at Cité scolaire Chaptal." data-it="Assistenza informatica a docenti e studenti presso la Cité scolaire Chaptal.">Assistance informatique aux enseignants et aux élèves de la cité scolaire Chaptal.</span></p>
-  <ul><li><span data-en="Helped teachers use digital tools in the classroom." data-it="Ho affiancato i docenti nell’uso degli strumenti digitali in classe.">Accompagner les enseignants dans l’utilisation des outils numériques en classe.</span></li>
-<li><span data-en="Installed and updated educational software." data-it="Ho installato e aggiornato i software didattici.">Installer et mettre à jour les logiciels pédagogiques.</span></li>
-<li><span data-en="Troubleshot workstations, peripherals and network connections." data-it="Ho risolto problemi relativi a computer, periferiche e connessioni di rete.">Dépanner les postes de travail, les périphériques et les connexions réseau.</span></li></ul></div>
-  <p class="paper"><span data-en="Maintained IT equipment and supported teachers and students in the classroom." data-it="Manutenzione informatica e assistenza a docenti e studenti in aula.">Maintenance du parc informatique et accompagnement des enseignants et des élèves.</span></p>
-</article>
-<article>
-  <div class="job"><h3>DevCorp</h3><div class="date">01.2009 – 01.2010</div></div>
-  <div class="role"><span data-en="Founder & Web Developer" data-it="Fondatore e sviluppatore web">Fondateur & Développeur Web</span></div>
-  <div class="screen"><p><span data-en="Founded and ran DevCorp, an IT services company specializing in custom web development." data-it="Ho fondato e gestito DevCorp, una società di servizi informatici specializzata nello sviluppo web su misura.">Création et gestion de DevCorp, société de services informatiques spécialisée dans le développement web sur mesure.</span></p>
-  <ul><li><span data-en="Worked directly with clients to define requirements and agree on features." data-it="Ho raccolto le esigenze dei clienti e definito le funzionalità da sviluppare.">Recueillir les besoins des clients et définir les fonctionnalités à livrer.</span></li>
-<li><span data-en="Planned releases and managed client communication throughout each project." data-it="Ho pianificato le consegne e seguito i clienti in ogni fase dei progetti.">Planifier les projets et assurer le suivi avec les clients.</span></li>
-<li><span data-en="Built and deployed websites and applications using HTML, CSS and JavaScript." data-it="Ho sviluppato e pubblicato siti e applicazioni web in HTML, CSS e JavaScript.">Développer et mettre en production des sites et applications en HTML, CSS et JavaScript.</span></li></ul></div>
-  <p class="paper"><span data-en="Founded and ran a web development company. Delivered custom applications from client discovery through deployment." data-it="Fondazione e gestione di una società di servizi web. Sviluppo su misura, dalla raccolta dei requisiti al rilascio.">Création et gestion d’une société de services web. Développement sur mesure, du recueil des besoins à la mise en production.</span></p>
-</article></section>
-<aside><section><h2><span data-en="Skills" data-it="Competenze">Compétences</span></h2>
-<h4>Front-end</h4><div class="tags"><span>Angular</span> <span>TypeScript</span> <span>RxJS</span> <span>Signals</span> <span>NgRx SignalStore</span> <span>PrimeNG</span> <span>Tailwind CSS</span> <span>Ionic</span></div>
-<h4>Back-end</h4><div class="tags"><span>Node.js</span> <span>NestJS</span> <span>GraphQL</span> <span>Hasura</span> <span>REST</span> <span>PostgreSQL</span> <span>Supabase</span> <span>Keycloak</span> <span>Java</span> <span>Spring</span></div>
-<h4><span data-en="AI & quality" data-it="IA e qualità">IA et qualité</span></h4><div class="tags"><span>Claude Code</span> <span>MCP</span> <span>GitHub Copilot</span> <span>Vitest</span> <span>CI/CD</span></div>
-<h4>DevOps</h4><div class="tags"><span>Nx</span> <span>Git</span> <span>Docker</span> <span>AWS</span> <span>S3</span> <span>Coolify</span> <span>Linux</span></div>
-</section>
-<section><h2><span data-en="Projects" data-it="Progetti">Projets</span></h2>
-<h4>ZenPlanning</h4><p><span data-en="Online booking, scheduling and client records for beauty professionals." data-it="Prenotazioni, agenda e gestione clienti per i professionisti del settore estetico.">Réservation en ligne, agenda et suivi client pour les professionnels de la beauté.</span></p>
-<h4>GamingPals</h4><p><span data-en="Real-time gaming stats using the Riot API, asynchronous data collection and PostgreSQL caching." data-it="Statistiche di gioco in tempo reale con API Riot, raccolta asincrona e cache PostgreSQL.">Statistiques de jeu en temps réel avec l’API Riot, collecte asynchrone et cache PostgreSQL.</span></p></section>
-<section><h2><span data-en="Education" data-it="Formazione">Formation</span></h2><h4>Humanbooster · 2019</h4><p><span data-en="Java / J2EE Certificate" data-it="Certificazione Java / J2EE">Certificat Java / J2EE</span></p><h4>EPITECH · 2007 – 2010</h4><p><span data-en="Computer engineering" data-it="Ingegneria informatica">Ingénierie informatique</span></p></section>
-<section><h2><span data-en="Languages" data-it="Lingue">Langues</span></h2><p><span data-en="French · Native" data-it="Francese · Madrelingua">Français · Langue maternelle</span><br><span data-en="English" data-it="Inglese">Anglais</span> · B2 (TOEIC 700)<br><span data-en="Italian · Learning" data-it="Italiano · In apprendimento">Italien · En apprentissage</span><br><span data-en="Chinese" data-it="Cinese">Chinois</span></p></section>
-</aside></main></div>
-<script>
-const texts = [...document.querySelectorAll('[data-en]')];
-texts.forEach(el => el.dataset.fr = el.textContent);
-const buttons = [...document.querySelectorAll('[data-lang]')];
-const theme = document.querySelector('#theme');
-function remember(key, value) { try { localStorage.setItem(key, value); } catch {} }
-function saved(key) { try { return localStorage.getItem(key); } catch { return null; } }
-function setLanguage(lang) {
-  if (!['fr','en','it'].includes(lang)) lang = 'fr';
-  document.documentElement.lang = lang;
-  texts.forEach(el => el.textContent = el.dataset[lang]);
-  buttons.forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
-  document.title = 'Alain Yang — ' + document.querySelector('#role').textContent;
-  theme.setAttribute('aria-label', {fr:'Thème sombre',en:'Dark theme',it:'Tema scuro'}[lang]);
-}
-function setTheme(dark) {
-  document.documentElement.classList.toggle('dark',dark);
-  theme.setAttribute('aria-pressed',dark);
-}
-buttons.forEach(b => b.onclick = () => {
-  const lang = b.dataset.lang;
-  setLanguage(lang);
-  remember('lang',lang);
-  const url = new URL(location.href);
-  url.searchParams.set('lang',lang);
-  history.replaceState(null,'',url);
-});
-theme.onclick = () => {
-  const dark = !document.documentElement.classList.contains('dark');
-  setTheme(dark);
-  remember('theme',dark?'dark':'light');
-};
-document.querySelector('#print').onclick = () => window.print();
-setTheme(saved('theme') === 'dark');
-setLanguage(new URLSearchParams(location.search).get('lang') || saved('lang') || 'fr');
-</script>
-</body></html>
+    <div class="top-buttons">
+        <button class="print-btn" onclick="window.print()" aria-label="Print / Download PDF">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+        </button>
+        <button class="lang-toggle" onclick="toggleLang()" aria-label="Toggle language">
+            <span class="lang-text">EN</span>
+        </button>
+        <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">
+            <span class="icon-sun">&#9728;</span>
+            <span class="icon-moon">&#9790;</span>
+        </button>
+    </div>
+    <div class="container" style="position:relative;">
+        <header>
+            <div class="profile-img">
+                <img src="me2.jpg" alt="Alain Yang">
+            </div>
+            <div class="header-info">
+                <h1>Alain Yang</h1>
+                <p class="title"><span data-en="Senior Full Stack Engineer" data-it="Sviluppatore Full Stack Senior" data-fr="Ingénieur Full Stack Senior">Ingénieur Full Stack Senior</span></p>
+                <div class="contact-info">
+                    <a href="mailto:yangalain.fr@gmail.com">yangalain.fr@gmail.com</a>
+                    <a href="https://github.com/yangalainfr" target="_blank">GitHub</a>
+                    <a href="https://www.linkedin.com/in/alain-yang-10863088/" target="_blank">LinkedIn</a>
+                    <a href="https://les-minouilles.fr/fr/home" target="_blank">Les minouilles</a>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <section id="about">
+                <h2 data-en="About Me" data-fr="À propos" data-it="Chi sono">About Me</h2>
+                <p class="about-text"><span data-en="I build SaaS products with Angular and TypeScript. At Les Minouilles, I coordinate AI agents to develop, test and ship these applications." data-it="Sviluppo prodotti SaaS con Angular e TypeScript. Con Les Minouilles coordino agenti IA per sviluppare, testare e rilasciare queste applicazioni." data-fr="Je conçois des produits SaaS en Angular et TypeScript. Chez Les Minouilles, j’orchestre des agents IA pour développer, tester et livrer ces applications.">Je conçois des produits SaaS en Angular et TypeScript. Chez Les Minouilles, j’orchestre des agents IA pour développer, tester et livrer ces applications.</span> <span data-en="Italy · Remote across Europe" data-it="Italia · Da remoto in Europa" data-fr="Italie · À distance en Europe">Italie · À distance en Europe</span>.</p>
+
+
+
+                <ul class="about-highlights screen-only">
+                    <li>
+                        <strong data-en="Full-stack development" data-fr="Développement full-stack" data-it="Sviluppo full-stack">Full-stack development</strong>
+                        <span data-en="— Angular front-ends, Node.js / NestJS back-ends, all in TypeScript." data-fr="— front-ends Angular, back-ends Node.js / NestJS, le tout en TypeScript." data-it="— front-end Angular, back-end Node.js / NestJS, tutto in TypeScript.">— Angular front-ends, Node.js / NestJS back-ends, all in TypeScript.</span>
+                    </li>
+                    <li>
+                        <strong data-en="Databases &amp; APIs" data-fr="Bases de données &amp; API" data-it="Database &amp; API">Databases &amp; APIs</strong>
+                        <span data-en="— PostgreSQL modeling plus REST &amp; GraphQL API design." data-fr="— modélisation PostgreSQL et conception d'API REST &amp; GraphQL." data-it="— modellazione PostgreSQL e progettazione di API REST &amp; GraphQL.">— PostgreSQL modeling plus REST &amp; GraphQL API design.</span>
+                    </li>
+                    <li>
+                        <strong data-en="Architecture" data-fr="Architecture" data-it="Architettura">Architecture</strong>
+                        <span data-en="— clean, maintainable systems built on functional programming." data-fr="— systèmes propres et maintenables fondés sur la programmation fonctionnelle." data-it="— sistemi puliti e manutenibili basati sulla programmazione funzionale.">— clean, maintainable systems built on functional programming.</span>
+                    </li>
+                    <li>
+                        <strong data-en="DevOps &amp; deployment" data-fr="DevOps &amp; déploiement" data-it="DevOps &amp; deployment">DevOps &amp; deployment</strong>
+                        <span data-en="— Docker, CI/CD, cloud and self-hosted infrastructure." data-fr="— Docker, CI/CD, infrastructures cloud et auto-hébergées." data-it="— Docker, CI/CD, infrastrutture cloud e self-hosted.">— Docker, CI/CD, cloud and self-hosted infrastructure.</span>
+                    </li>
+                    <li>
+                        <strong data-en="AI-assisted workflows" data-fr="Workflows assistés par IA" data-it="Workflow assistiti dall'IA">AI-assisted workflows</strong>
+                        <span data-en="— Claude Code and MCP for agent orchestration, testing and code review." data-it="— Claude Code e MCP per coordinare agenti, test e revisioni del codice." data-fr="— Claude Code et MCP pour coordonner les agents, les tests et les revues de code.">— Claude Code et MCP pour coordonner les agents, les tests et les revues de code.</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section id="experience">
+                <h2 data-en="Experience" data-fr="Expérience" data-it="Esperienza">Experience</h2>
+
+                <div class="experience-item">
+                    <h3><span data-en="Founder & Full Stack Engineer" data-it="Fondatore e sviluppatore Full Stack" data-fr="Fondateur & Ingénieur Full Stack">Fondateur & Ingénieur Full Stack</span></h3>
+                    <p class="company">Les Minouilles</p>
+                    <p class="date"><span data-en="Aug 2026 - Present" data-it="Ago 2026 - Oggi" data-fr="Août 2026 - Aujourd’hui">Août 2026 - Aujourd’hui</span></p>
+                    <div class="description screen-only">
+                        <p><span data-en="Independent web development studio building custom business applications, SaaS products and AI-assisted development tools." data-it="Studio indipendente specializzato in applicazioni gestionali, prodotti SaaS e automazione dello sviluppo software con agenti IA." data-fr="Studio indépendant de développement web spécialisé dans les applications métier, les produits SaaS et l’automatisation du développement par l’IA.">Studio indépendant de développement web spécialisé dans les applications métier, les produits SaaS et l’automatisation du développement par l’IA.</span></p>
+  <ul><li><span data-en="Orchestrate AI agents with Claude Code and MCP on self-hosted infrastructure, from specification to deployment." data-it="Orchestro agenti IA con Claude Code e MCP su un’infrastruttura che gestisco direttamente, dalle specifiche al rilascio in produzione." data-fr="Orchestrer des agents IA avec Claude Code et MCP sur une infrastructure auto-hébergée, de la spécification au déploiement.">Orchestrer des agents IA avec Claude Code et MCP sur une infrastructure auto-hébergée, de la spécification au déploiement.</span></li>
+<li><span data-en="Define acceptance criteria, break features into tasks and track each agent’s progress." data-it="Definisco i criteri di accettazione, suddivido le funzionalità in attività e seguo l’avanzamento degli agenti." data-fr="Définir les critères d’acceptation, découper les fonctionnalités en tâches et suivre l’avancement des agents.">Définir les critères d’acceptation, découper les fonctionnalités en tâches et suivre l’avancement des agents.</span></li>
+<li><span data-en="Automate testing and code reviews, adjusting review depth to the risk of each change." data-it="Automatizzo i test e la revisione del codice, adattando i controlli al rischio di ogni modifica." data-fr="Automatiser les tests et les revues de code, puis adapter la profondeur des contrôles au risque de chaque modification.">Automatiser les tests et les revues de code, puis adapter la profondeur des contrôles au risque de chaque modification.</span></li>
+<li><span data-en="Monitor CI/CD checks and optimize token usage across agents." data-it="Monitoro le pipeline CI/CD e ottimizzo il consumo di token degli agenti." data-fr="Suivre les résultats de la CI/CD et optimiser la consommation de tokens des agents.">Suivre les résultats de la CI/CD et optimiser la consommation de tokens des agents.</span></li>
+<li><span data-en="Build ZenPlanning, a booking and client management platform for independent beauty professionals." data-it="Sviluppo ZenPlanning, una piattaforma per la gestione delle prenotazioni e dei clienti dei centri estetici." data-fr="Concevoir ZenPlanning, un SaaS de réservation et de suivi client pour les professionnels de la beauté.">Concevoir ZenPlanning, un SaaS de réservation et de suivi client pour les professionnels de la beauté.</span></li>
+<li><span data-en="Develop Angular interfaces and build GraphQL APIs with NestJS in a TypeScript Nx monorepo." data-it="Realizzo interfacce Angular e API GraphQL con NestJS in un monorepo Nx in TypeScript." data-fr="Développer les interfaces Angular et les API NestJS et GraphQL en TypeScript dans un monorepo Nx.">Développer les interfaces Angular et les API NestJS et GraphQL en TypeScript dans un monorepo Nx.</span></li>
+<li><span data-en="Manage PostgreSQL databases and deploy, host and maintain applications with Docker." data-it="Gestisco i database PostgreSQL, il rilascio con Docker, l’hosting e la manutenzione delle applicazioni." data-fr="Administrer les bases PostgreSQL et assurer le déploiement, l’hébergement et la maintenance des applications avec Docker.">Administrer les bases PostgreSQL et assurer le déploiement, l’hébergement et la maintenance des applications avec Docker.</span></li></ul>
+                    </div>
+                    <div class="description print-only"><ul><li><span data-en="Founded an independent studio and built ZenPlanning, a booking and client management SaaS. Orchestrate AI agents with Claude Code and MCP to plan tasks, write and test code, automate reviews and monitor CI/CD." data-it="Studio indipendente. Sviluppo di ZenPlanning, piattaforma SaaS per prenotazioni e gestione clienti. Orchestrazione di agenti IA con Claude Code e MCP per pianificazione, sviluppo, test, revisione del codice e controllo delle pipeline CI/CD." data-fr="Studio indépendant. Développement de ZenPlanning, SaaS de réservation et de suivi client. Orchestration d’agents IA avec Claude Code et MCP pour planifier les tâches, écrire et tester le code, automatiser les revues et suivre la CI/CD.">Studio indépendant. Développement de ZenPlanning, SaaS de réservation et de suivi client. Orchestration d’agents IA avec Claude Code et MCP pour planifier les tâches, écrire et tester le code, automatiser les revues et suivre la CI/CD.</span></li></ul></div>
+                </div>
+
+                <div class="experience-item">
+                    <h3><span data-en="Full Stack Engineer" data-it="Sviluppatore Full Stack" data-fr="Ingénieur Full Stack">Ingénieur Full Stack</span> · Freelance</h3>
+                    <p class="company">CinéDéco</p>
+                    <p class="date"><span data-en="Jun 2026 - Present" data-it="Giu 2026 - Oggi" data-fr="Juin 2026 - Aujourd’hui">Juin 2026 - Aujourd’hui</span></p>
+                    <div class="description screen-only">
+                        <p><span data-en="Film and TV production platform for location scouting, set decoration, scheduling, crew coordination, inventory and supplier management." data-it="Piattaforma per la preparazione di produzioni cinematografiche e televisive, dalla ricerca delle location alla gestione di scenografie, calendari, troupe, inventario e fornitori." data-fr="Plateforme de préparation des tournages cinéma et télévision qui réunit repérages, décoration, planning, équipes, inventaire et fournisseurs.">Plateforme de préparation des tournages cinéma et télévision qui réunit repérages, décoration, planning, équipes, inventaire et fournisseurs.</span></p>
+  <ul><li><span data-en="Build script import tools and interactive maps for location scouting." data-it="Sviluppo strumenti per importare le sceneggiature e pianificare i sopralluoghi su mappe interattive." data-fr="Développer l’import de scénarios et les cartes interactives pour préparer les repérages.">Développer l’import de scénarios et les cartes interactives pour préparer les repérages.</span></li>
+<li><span data-en="Design role-based approval workflows for production teams." data-it="Configuro i flussi di approvazione in base ai ruoli della troupe." data-fr="Concevoir les parcours de validation selon les rôles des équipes de production.">Concevoir les parcours de validation selon les rôles des équipes de production.</span></li>
+<li><span data-en="Generate PDF documents to share production information." data-it="Realizzo esportazioni in PDF per condividere i documenti di produzione." data-fr="Générer les documents PDF nécessaires au partage des informations de tournage.">Générer les documents PDF nécessaires au partage des informations de tournage.</span></li>
+<li><span data-en="Develop Angular interfaces and NestJS services in an Nx monorepo." data-it="Sviluppo interfacce Angular e servizi NestJS in un monorepo Nx." data-fr="Développer les interfaces Angular et les services NestJS dans un monorepo Nx.">Développer les interfaces Angular et les services NestJS dans un monorepo Nx.</span></li>
+<li><span data-en="Model production data in PostgreSQL and integrate single sign-on (SSO) with Keycloak." data-it="Modello i dati in PostgreSQL e integro l’autenticazione unica (SSO) con Keycloak." data-fr="Modéliser les données dans PostgreSQL et intégrer l’authentification unique (SSO) avec Keycloak.">Modéliser les données dans PostgreSQL et intégrer l’authentification unique (SSO) avec Keycloak.</span></li></ul>
+                    </div>
+                    <div class="description print-only"><ul><li><span data-en="Film and TV production platform for scouting, set decoration and scheduling. Built script imports, interactive maps, PDF exports and role-based approvals with Angular, NestJS, Nx, PostgreSQL and Keycloak SSO." data-it="Piattaforma per cinema e TV dedicata a sopralluoghi, scenografie e pianificazione. Importazione di sceneggiature, mappe, PDF e approvazioni per ruolo con Angular, NestJS, Nx, PostgreSQL e Keycloak SSO." data-fr="Plateforme cinéma et TV pour les repérages, les décors et le planning. Import de scénarios, cartes interactives, exports PDF et validations par rôle. Angular, NestJS, Nx, PostgreSQL et SSO Keycloak.">Plateforme cinéma et TV pour les repérages, les décors et le planning. Import de scénarios, cartes interactives, exports PDF et validations par rôle. Angular, NestJS, Nx, PostgreSQL et SSO Keycloak.</span></li></ul></div>
+                </div>
+
+                <div class="experience-item">
+                    <h3><span data-en="Full Stack Engineer" data-it="Sviluppatore Full Stack" data-fr="Ingénieur Full Stack">Ingénieur Full Stack</span></h3>
+                    <p class="company">Molecule Science · Montpellier</p>
+                    <p class="date" data-en="Mar 2022 - Jun 2026" data-fr="Mars 2022 - Juin 2026" data-it="Mar 2022 - Giu 2026">Mar 2022 - Jun 2026</p>
+                    <div class="description screen-only">
+                        <p><span data-en="AdTech SaaS platform bringing media plans, ad campaigns and data from multiple demand-side platforms (DSPs) into one place." data-it="Piattaforma SaaS AdTech che riunisce piani media, campagne pubblicitarie e dati provenienti da diverse piattaforme di acquisto programmatico (DSP)." data-fr="Plateforme SaaS AdTech centralisant les plans médias, les campagnes publicitaires et les données de plusieurs plateformes d’achat programmatique (DSP).">Plateforme SaaS AdTech centralisant les plans médias, les campagnes publicitaires et les données de plusieurs plateformes d’achat programmatique (DSP).</span></p>
+  <ul><li><span data-en="Defined campaign planning and tracking requirements with product owners." data-it="Ho definito con i Product Owner i requisiti per la pianificazione e il monitoraggio delle campagne." data-fr="Cadrer les besoins de planification et de suivi des campagnes avec les Product Owners.">Cadrer les besoins de planification et de suivi des campagnes avec les Product Owners.</span></li>
+<li><span data-en="Built Angular interfaces and Node.js services in TypeScript." data-it="Ho progettato interfacce Angular e servizi Node.js in TypeScript." data-fr="Concevoir les interfaces Angular et les services Node.js en TypeScript.">Concevoir les interfaces Angular et les services Node.js en TypeScript.</span></li>
+<li><span data-en="Applied functional programming techniques to transform advertising data." data-it="Ho applicato i principi della programmazione funzionale all’elaborazione dei dati pubblicitari." data-fr="Appliquer les principes de programmation fonctionnelle au traitement des données publicitaires.">Appliquer les principes de programmation fonctionnelle au traitement des données publicitaires.</span></li>
+<li><span data-en="Designed PostgreSQL data models and exposed GraphQL APIs through Hasura." data-it="Ho modellato i dati in PostgreSQL ed esposto API GraphQL tramite Hasura." data-fr="Modéliser les données dans PostgreSQL et exposer les API GraphQL avec Hasura.">Modéliser les données dans PostgreSQL et exposer les API GraphQL avec Hasura.</span></li>
+<li><span data-en="Optimized data pipelines and application performance." data-it="Ho ottimizzato i flussi di elaborazione dei dati e le prestazioni dell’applicazione." data-fr="Optimiser les flux de traitement des données et les performances de l’application.">Optimiser les flux de traitement des données et les performances de l’application.</span></li>
+<li><span data-en="Deployed and maintained services on AWS." data-it="Ho gestito il rilascio e la manutenzione dei servizi su AWS." data-fr="Déployer et maintenir les services sur AWS.">Déployer et maintenir les services sur AWS.</span></li></ul>
+                    </div>
+                    <div class="description print-only"><ul><li><span data-en="AdTech SaaS platform for media plans, campaigns and DSP data. Built Angular interfaces and Node.js services using functional TypeScript. Modeled PostgreSQL data, exposed GraphQL APIs with Hasura and deployed services on AWS." data-it="SaaS AdTech per piani media, campagne e dati delle DSP. Interfacce Angular, servizi Node.js e programmazione funzionale in TypeScript. Modellazione dei dati in PostgreSQL, API GraphQL con Hasura e rilascio su AWS." data-fr="SaaS AdTech centralisant plans médias, campagnes et données de DSP. Interfaces Angular, services Node.js et traitement fonctionnel des données en TypeScript. Modélisation PostgreSQL, API GraphQL avec Hasura et déploiement sur AWS.">SaaS AdTech centralisant plans médias, campagnes et données de DSP. Interfaces Angular, services Node.js et traitement fonctionnel des données en TypeScript. Modélisation PostgreSQL, API GraphQL avec Hasura et déploiement sur AWS.</span></li></ul></div>
+                </div>
+
+                <div class="experience-item">
+                    <h3><span data-en="Front-End Developer" data-it="Sviluppatore Front-End" data-fr="Développeur Front-End">Développeur Front-End</span></h3>
+                    <p class="company">eMoteev · Paris</p>
+                    <p class="date" data-en="Jul 2020 - May 2022" data-fr="Juil 2020 - Mai 2022" data-it="Lug 2020 - Mag 2022">Jul 2020 - May 2022</p>
+                    <div class="description screen-only">
+                        <p><span data-en="Moved from creative design into front-end development to build interactive ads for programmatic campaigns." data-it="Dopo l’esperienza nel design pubblicitario, sono passato allo sviluppo front-end di formati interattivi per campagne programmatiche." data-fr="Développement de formats publicitaires interactifs pour des campagnes programmatiques, après une première expérience en création graphique chez eMoteev.">Développement de formats publicitaires interactifs pour des campagnes programmatiques, après une première expérience en création graphique chez eMoteev.</span></p>
+  <ul><li><span data-en="Worked with designers and account teams to translate advertiser briefs into interactive experiences." data-it="Ho tradotto i brief dei clienti in interazioni con il supporto dei team creativo e commerciale." data-fr="Traduire les briefs des annonceurs en interactions avec les équipes créatives et commerciales.">Traduire les briefs des annonceurs en interactions avec les équipes créatives et commerciales.</span></li>
+<li><span data-en="Built reusable components in HTML, CSS and JavaScript." data-it="Ho sviluppato componenti riutilizzabili in HTML, CSS e JavaScript." data-fr="Développer des composants réutilisables en HTML, CSS et JavaScript.">Développer des composants réutilisables en HTML, CSS et JavaScript.</span></li>
+<li><span data-en="Integrated video, carousels and expandable banners into rich media ads." data-it="Ho integrato video, caroselli e banner espandibili negli annunci rich media." data-fr="Intégrer vidéos, carrousels et bannières dépliables dans les créations rich media.">Intégrer vidéos, carrousels et bannières dépliables dans les créations rich media.</span></li>
+<li><span data-en="Optimized load times and tested rendering across browsers." data-it="Ho ottimizzato i tempi di caricamento e verificato la compatibilità tra browser." data-fr="Optimiser les temps de chargement et tester le rendu sur différents navigateurs.">Optimiser les temps de chargement et tester le rendu sur différents navigateurs.</span></li></ul>
+                    </div>
+                    <div class="description print-only"><ul><li><span data-en="Developed interactive ad components in JavaScript, HTML and CSS. Optimized load times and tested browser compatibility." data-it="Componenti rich media in JavaScript, HTML e CSS per campagne programmatiche. Ottimizzazione dei tempi di caricamento e test di compatibilità tra browser." data-fr="Composants rich media en JavaScript, HTML et CSS pour des campagnes programmatiques. Optimisation du chargement et tests de compatibilité entre navigateurs.">Composants rich media en JavaScript, HTML et CSS pour des campagnes programmatiques. Optimisation du chargement et tests de compatibilité entre navigateurs.</span></li></ul></div>
+                </div>
+
+                <div class="experience-item">
+                    <h3><span data-en="Creative Designer" data-it="Designer pubblicitario" data-fr="Designer créatif">Designer créatif</span></h3>
+                    <p class="company">eMoteev · Paris</p>
+                    <p class="date" data-en="Jul 2019 - Jul 2020" data-fr="Juil 2019 - Juil 2020" data-it="Lug 2019 - Lug 2020">Jul 2019 - Jul 2020</p>
+                    <div class="description screen-only">
+                        <p><span data-en="Designed interactive ads for display campaigns." data-it="Ideazione e realizzazione di annunci interattivi per campagne display." data-fr="Création de publicités interactives pour des campagnes display.">Création de publicités interactives pour des campagnes display.</span></p>
+  <ul><li><span data-en="Created visuals and prototyped interactions in HTML5, CSS3 and JavaScript." data-it="Ho progettato la grafica e prototipato le interazioni in HTML5, CSS3 e JavaScript." data-fr="Concevoir les visuels et prototyper les interactions en HTML5, CSS3 et JavaScript.">Concevoir les visuels et prototyper les interactions en HTML5, CSS3 et JavaScript.</span></li>
+<li><span data-en="Adapted layouts and animations to different devices and ad formats." data-it="Ho adattato animazioni e layout ai diversi formati e dispositivi." data-fr="Adapter les animations et les mises en page aux différents formats et supports.">Adapter les animations et les mises en page aux différents formats et supports.</span></li>
+<li><span data-en="Checked file size, dimensions and compatibility against ad network requirements." data-it="Ho verificato il peso, le dimensioni e la compatibilità dei file prima della pubblicazione." data-fr="Vérifier le poids, les dimensions et la compatibilité des fichiers avant diffusion.">Vérifier le poids, les dimensions et la compatibilité des fichiers avant diffusion.</span></li></ul>
+                    </div>
+                    <div class="description print-only"><ul><li><span data-en="Designed and prototyped interactive display ads in HTML5, CSS3 and JavaScript." data-it="Progettazione e prototipazione di annunci interattivi in HTML5, CSS3 e JavaScript." data-fr="Conception et prototypage d’annonces interactives en HTML5, CSS3 et JavaScript.">Conception et prototypage d’annonces interactives en HTML5, CSS3 et JavaScript.</span></li></ul></div>
+                </div>
+
+                <div class="experience-item">
+                    <h3><span data-en="IT Support Assistant" data-it="Assistente informatico (TICE / AED)" data-fr="Assistant informatique (TICE / AED)">Assistant informatique (TICE / AED)</span></h3>
+                    <p class="company">Cité scolaire Chaptal · Paris</p>
+                    <p class="date" data-en="Sep 2011 - Sep 2012" data-fr="Sept 2011 - Sept 2012" data-it="Set 2011 - Set 2012">Sep 2011 - Sep 2012</p>
+                    <div class="description screen-only">
+                        <p><span data-en="Provided IT support to teachers and students at Cité scolaire Chaptal." data-it="Assistenza informatica a docenti e studenti presso la Cité scolaire Chaptal." data-fr="Assistance informatique aux enseignants et aux élèves de la cité scolaire Chaptal.">Assistance informatique aux enseignants et aux élèves de la cité scolaire Chaptal.</span></p>
+  <ul><li><span data-en="Helped teachers use digital tools in the classroom." data-it="Ho affiancato i docenti nell’uso degli strumenti digitali in classe." data-fr="Accompagner les enseignants dans l’utilisation des outils numériques en classe.">Accompagner les enseignants dans l’utilisation des outils numériques en classe.</span></li>
+<li><span data-en="Installed and updated educational software." data-it="Ho installato e aggiornato i software didattici." data-fr="Installer et mettre à jour les logiciels pédagogiques.">Installer et mettre à jour les logiciels pédagogiques.</span></li>
+<li><span data-en="Troubleshot workstations, peripherals and network connections." data-it="Ho risolto problemi relativi a computer, periferiche e connessioni di rete." data-fr="Dépanner les postes de travail, les périphériques et les connexions réseau.">Dépanner les postes de travail, les périphériques et les connexions réseau.</span></li></ul>
+                    </div>
+                    <div class="description print-only"><ul><li><span data-en="Maintained IT equipment and supported teachers and students in the classroom." data-it="Manutenzione informatica e assistenza a docenti e studenti in aula." data-fr="Maintenance du parc informatique et accompagnement des enseignants et des élèves.">Maintenance du parc informatique et accompagnement des enseignants et des élèves.</span></li></ul></div>
+                </div>
+
+                <div class="experience-item">
+                    <h3><span data-en="Founder & Web Developer" data-it="Fondatore e sviluppatore web" data-fr="Fondateur & Développeur Web">Fondateur & Développeur Web</span></h3>
+                    <p class="company">DevCorp · Paris</p>
+                    <p class="date" data-en="Jan 2009 - Jan 2010" data-fr="Jan 2009 - Jan 2010" data-it="Gen 2009 - Gen 2010">Jan 2009 - Jan 2010</p>
+                    <div class="description screen-only">
+                        <p><span data-en="Founded and ran DevCorp, an IT services company specializing in custom web development." data-it="Ho fondato e gestito DevCorp, una società di servizi informatici specializzata nello sviluppo web su misura." data-fr="Création et gestion de DevCorp, société de services informatiques spécialisée dans le développement web sur mesure.">Création et gestion de DevCorp, société de services informatiques spécialisée dans le développement web sur mesure.</span></p>
+  <ul><li><span data-en="Worked directly with clients to define requirements and agree on features." data-it="Ho raccolto le esigenze dei clienti e definito le funzionalità da sviluppare." data-fr="Recueillir les besoins des clients et définir les fonctionnalités à livrer.">Recueillir les besoins des clients et définir les fonctionnalités à livrer.</span></li>
+<li><span data-en="Planned releases and managed client communication throughout each project." data-it="Ho pianificato le consegne e seguito i clienti in ogni fase dei progetti." data-fr="Planifier les projets et assurer le suivi avec les clients.">Planifier les projets et assurer le suivi avec les clients.</span></li>
+<li><span data-en="Built and deployed websites and applications using HTML, CSS and JavaScript." data-it="Ho sviluppato e pubblicato siti e applicazioni web in HTML, CSS e JavaScript." data-fr="Développer et mettre en production des sites et applications en HTML, CSS et JavaScript.">Développer et mettre en production des sites et applications en HTML, CSS et JavaScript.</span></li></ul>
+                    </div>
+                    <div class="description print-only"><ul><li><span data-en="Founded and ran a web development company. Delivered custom applications from client discovery through deployment." data-it="Fondazione e gestione di una società di servizi web. Sviluppo su misura, dalla raccolta dei requisiti al rilascio." data-fr="Création et gestion d’une société de services web. Développement sur mesure, du recueil des besoins à la mise en production.">Création et gestion d’une société de services web. Développement sur mesure, du recueil des besoins à la mise en production.</span></li></ul></div>
+                </div>
+            </section>
+
+            <section id="projects" class="screen-only">
+                <h2><span data-en="Projects" data-it="Progetti" data-fr="Projets">Projets</span></h2>
+                <div class="project-item"><h3>ZenPlanning</h3><div class="description"><span data-en="Online booking, scheduling and client records for beauty professionals." data-it="Prenotazioni, agenda e gestione clienti per i professionisti del settore estetico." data-fr="Réservation en ligne, agenda et suivi client pour les professionnels de la beauté.">Réservation en ligne, agenda et suivi client pour les professionnels de la beauté.</span></div></div>
+                <div class="project-item"><h3>GamingPals</h3><div class="description"><span data-en="Real-time gaming stats using the Riot API, asynchronous data collection and PostgreSQL caching." data-it="Statistiche di gioco in tempo reale con API Riot, raccolta asincrona e cache PostgreSQL." data-fr="Statistiques de jeu en temps réel avec l’API Riot, collecte asynchrone et cache PostgreSQL.">Statistiques de jeu en temps réel avec l’API Riot, collecte asynchrone et cache PostgreSQL.</span></div></div>
+            </section>
+            <section id="education">
+                <h2 data-en="Education" data-fr="Formation" data-it="Formazione">Education</h2>
+
+                <div class="education-item">
+                    <h3><span data-en="Computer engineering" data-it="Ingegneria informatica" data-fr="Ingénierie informatique">Ingénierie informatique</span></h3>
+                    <p class="school">EPITECH - European Institute of Technology</p>
+                    <p class="date">2007 - 2010</p>
+                    <div class="description" data-en="Intensive programming curriculum with focus on practical projects" data-fr="Formation intensive en programmation axée sur les projets pratiques" data-it="Curriculum intensivo di programmazione focalizzato su progetti pratici">
+                        Intensive programming curriculum with focus on practical projects
+                    </div>
+                </div>
+
+                <div class="education-item">
+                    <h3 data-en="Certificate - Computer Science (Java/J2EE)" data-fr="Certificat - Informatique (Java/J2EE)" data-it="Certificato - Informatica (Java/J2EE)">Certificate - Computer Science (Java/J2EE)</h3>
+                    <p class="school">Humanbooster</p>
+                    <p class="date">2019</p>
+                    <div class="description">
+                        Java - Spring - REST - Hibernate - Servlet - JPA
+                    </div>
+                </div>
+            </section>
+
+            <section id="skills">
+                <h2 data-en="Skills" data-fr="Compétences" data-it="Competenze">Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h4 data-en="Languages" data-fr="Langages" data-it="Linguaggi">Languages</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">TypeScript</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">Java</span>
+                            <span class="skill-tag">PL/pgSQL</span>
+                            <span class="skill-tag">HTML/CSS</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Frontend</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Angular</span>
+                            <span class="skill-tag">RxJS</span>
+                            <span class="skill-tag">Signals</span>
+                            <span class="skill-tag">NgRx SignalStore</span>
+                            <span class="skill-tag">Ionic</span>
+                            <span class="skill-tag">PrimeNG</span>
+                            <span class="skill-tag">Tailwind</span>
+                            <span class="skill-tag">Rich Media</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Backend</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">NestJS</span>
+                            <span class="skill-tag">GraphQL</span>
+                            <span class="skill-tag">Hasura</span>
+                            <span class="skill-tag">REST APIs</span>
+                            <span class="skill-tag">Keycloak</span>
+                            <span class="skill-tag">Looker API</span>
+                            <span class="skill-tag">Spring</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4 data-en="Database & Cloud" data-fr="Base de données & Cloud" data-it="Database & Cloud">Database & Cloud</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">PostgreSQL</span>
+                            <span class="skill-tag">Supabase</span>
+                            <span class="skill-tag">AWS</span>
+                            <span class="skill-tag">S3</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4 data-en="Tools" data-fr="Outils" data-it="Strumenti">Tools</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">Nx</span>
+                            <span class="skill-tag">Coolify</span>
+                            <span class="skill-tag">Linux</span>
+                            <span class="skill-tag">CI/CD</span>
+                            <span class="skill-tag">Vitest</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4 data-en="AI Development" data-fr="Développement IA" data-it="Sviluppo IA">AI Development</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">GitHub Copilot</span>
+                            <span class="skill-tag">Claude Code</span>
+                            <span class="skill-tag">MCP</span>
+                            <span class="skill-tag">Prompt Engineering</span>
+                            <span class="skill-tag" data-en="AI-Assisted Coding" data-fr="Programmation assistée par IA" data-it="Programmazione assistita da IA">AI-Assisted Coding</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4 data-en="Spoken Languages" data-fr="Langues parlées" data-it="Lingue parlate">Spoken Languages</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag" data-en="French — Native" data-fr="Français — Natif" data-it="Francese — Madrelingua">French — Native</span>
+                            <span class="skill-tag" data-en="English — B2 (TOEIC 700)" data-fr="Anglais — B2 (TOEIC 700)" data-it="Inglese — B2 (TOEIC 700)">English — B2 (TOEIC 700)</span>
+                            <span class="skill-tag"><span data-en="Chinese" data-it="Cinese" data-fr="Chinois">Chinois</span></span>
+                            <span class="skill-tag" data-en="Italian — Learning" data-fr="Italien — En apprentissage" data-it="Italiano — In apprendimento">Italian — Learning</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Alain Yang. All rights reserved.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        function toggleTheme() {
+            document.body.classList.toggle('light-mode');
+            const isLight = document.body.classList.contains('light-mode');
+            localStorage.setItem('theme', isLight ? 'light' : 'dark');
+        }
+
+        function toggleLang() {
+            const currentLang = document.documentElement.lang;
+            const langs = ['fr', 'en', 'it'];
+            const currentIndex = langs.indexOf(currentLang);
+            const newLang = langs[(currentIndex + 1) % langs.length];
+            setLang(newLang);
+            localStorage.setItem('lang', newLang);
+            const url = new URL(location.href);
+            url.searchParams.set('lang', newLang);
+            history.replaceState(null, '', url);
+        }
+
+        function setLang(lang) {
+            document.querySelectorAll('[data-en]').forEach(el => {
+                const text = el.getAttribute('data-' + lang);
+                if (text) el.textContent = text;
+            });
+            const labels = { fr: 'EN', en: 'IT', it: 'FR' };
+            document.querySelector('.lang-text').textContent = labels[lang];
+            document.documentElement.lang = lang;
+            document.title = 'Alain Yang — ' + document.querySelector('.title').textContent;
+        }
+
+        // Load saved theme (default: light)
+        if (localStorage.getItem('theme') !== 'dark') {
+            document.body.classList.add('light-mode');
+        }
+
+        // Load saved language (default: fr)
+        const savedLang = localStorage.getItem("lang") || "fr";
+        const requested = new URLSearchParams(location.search).get('lang');
+        setLang(['fr','en','it'].includes(requested) ? requested : savedLang);
+
+    </script>
+</body>
+</html>
