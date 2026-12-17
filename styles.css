@@ -525,8 +525,12 @@ body.light-mode .theme-toggle .icon-moon {
     }
 
     .contact-info {
-        gap: 14px;
-        justify-content: flex-start;
+        display: grid;
+        grid-template-rows: auto auto;
+        grid-auto-flow: column;
+        grid-auto-columns: max-content;
+        gap: 2px 24px;
+        justify-content: start;
     }
 
     .contact-info a {
@@ -534,27 +538,13 @@ body.light-mode .theme-toggle .icon-moon {
         font-size: 8pt;
     }
 
-    .contact-info a[href^="https://github"]::after {
-        content: " github.com/yangalainfr";
-    }
-
-    .contact-info a[href^="https://www.linkedin"]::after {
-        content: " linkedin.com/in/alain-yang-10863088";
-    }
-
-    .contact-info a[href^="https://les-minouilles"]::after {
-        content: " les-minouilles.fr";
-    }
-
-    .contact-info a[href^="https://github"],
-    .contact-info a[href^="https://www.linkedin"],
-    .contact-info a[href^="https://les-minouilles"] {
+    .contact-info a[href^="https://"] {
         font-size: 0;
+        white-space: nowrap;
     }
 
-    .contact-info a[href^="https://github"]::after,
-    .contact-info a[href^="https://www.linkedin"]::after,
-    .contact-info a[href^="https://les-minouilles"]::after {
+    .contact-info a[href^="https://"]::after {
+        content: attr(href);
         font-size: 8pt;
     }
 
